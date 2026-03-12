@@ -1,0 +1,38 @@
+{
+  "productName": "MLB Starting Lineup Memory",
+  "version": "0.1.0",
+  "identifier": "com.mlb.lineup-memory",
+  "build": {
+    "frontendDist": "../dist",
+    "devUrl": "http://localhost:1420",
+    "beforeDevCommand": "npm run dev",
+    "beforeBuildCommand": "npm run build"
+  },
+  "app": {
+    "withGlobalTauri": true,
+    "windows": [
+      {
+        "label": "main",
+        "title": "MLB Starting Lineup Memory",
+        "width": 900,
+        "height": 700,
+        "minWidth": 600,
+        "minHeight": 500
+      }
+    ]
+  },
+  "bundle": {
+    "active": true,
+    "targets": "all",
+    "icon": [],
+    "windows": {
+      "certificateThumbprint": null,
+      "digestAlgorithm": "sha256",
+      "timestampUrl": ""
+    },
+    "longDescription": "Memorize all MLB team starting lineups by position.",
+    "shortDescription": "MLB lineup memorization",
+    "category": "Utility"
+  },
+  "plugins": {}
+}
